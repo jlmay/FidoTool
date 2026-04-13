@@ -1,0 +1,38 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.ilk
+*.pdb
+*.idb
+*.obj
+*.pch
+*.res
+*.manifest
+*.exp
+*.lib
+
+# Build outputs
+x64/
+Debug/
+Release/
+ARM/
+ARM64/
+*.exe
+*.dll
+
+# ImGui build intermediates (if any)
+imgui.ini
+
+# WorkBuddy
+.workbuddy/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+.DS_Store
